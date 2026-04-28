@@ -18,6 +18,7 @@ COPY ./disati.backup .
 # If the database has already initialized, anything is going 
 # to be executed
 COPY ./init-db.sh /docker-entrypoint-initdb.d/init-db.sh
+COPY ./initdb.sql /docker-entrypoint-initdb.d/initdb.sql
 
 # Grant execution permissions for the init-db.sh script
 RUN chmod +x /docker-entrypoint-initdb.d/init-db.sh

@@ -65,6 +65,7 @@ INSTALLED_APPS = [
     'django_extensions',
     #required by geodjango
     'django.contrib.gis',
+    'parquenatural',
     #para el CORS
     'corsheaders',
     'rest_framework',
@@ -146,7 +147,7 @@ DATABASES = {
         'HOST': os.getenv('POSTGRES_HOST'),
         'PORT': os.getenv('POSTGRES_PORT'),
         'OPTIONS': {
-            'options': '-c search_path=public',
+            'options': '-c search_path=parque_natural,public',
         }
     }
 }
